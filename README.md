@@ -1,4 +1,4 @@
-# On-chain SQL
+# On-chain SQL Analytics
 
 SQL that answers questions about public blockchain activity, written for [Dune](https://dune.com). There are three sets, each with a public dashboard:
 
@@ -32,8 +32,8 @@ Not tested: **these versions have not been run on Dune.** Run time, cost, real r
 To repeat the checks:
 
 ```bash
-git clone https://github.com/Ndifreke000/onchain-sql.git
-cd onchain-sql
+git clone https://github.com/Ndifreke000/onchain-sql-analytics.git
+cd onchain-sql-analytics
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r tests/requirements.txt
 python -m unittest discover -s tests -v
